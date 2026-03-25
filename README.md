@@ -9,10 +9,10 @@
 
 | 項目        | 填寫           |
 | ----------- | -------------- |
-| 組別        | 第 ＿ 組       |
-| 組員        |                |
+| 組別        | 第十組       |
+| 組員        | 吳宸宇 林富閎 葉政毅 張承新  |
 | GitHub Repo |                |
-| 報告日期    | 2025 / ＿ / ＿ |
+| 報告日期    | 2025 / 3 / 25 |
 
 ---
 
@@ -164,11 +164,12 @@ blocking: 這個會影響其他功能，需要修一下才能 merge。
 
 | 組員姓名 | 負責分支 | 主要修改內容 | PR 連結 | 是否完成 |
 | -------- | -------- | ------------ | ------- | -------- |
-|          |          |              |         | ✅ / ❌  |
-|          |          |              |         | ✅ / ❌  |
-|          |          |              |         | ✅ / ❌  |
-|          |          |              |         | ✅ / ❌  |
-|          |          |              |         | ✅ / ❌  |
+|吳宸宇    |feature/eric| 風格和搜尋記錄功能|[gh pr checkout 2](https://github.com/Eric-wu0805/w5-collab-group10/pull/2#issue-4132033175)| ✅ / ❌  |
+|林富閎    |feature/member-a|在 .message 裡加上時間戳 span|https://github.com/Eric-wu0805/w5-collab-group10/pull/3#issue-4132038751| ✅ / ❌  |
+|葉政毅          |feature/james|新增貼圖功能 |https://github.com/Eric-wu0805/w5-collab-group10/pull/4#issue-4132081179         | ✅ / ❌  |
+|林富閎|feature/member-c|在 header 下方加字數統計 p 元素 |https://github.com/Eric-wu0805/w5-collab-group10/pull/6#issue-4132093679| ✅ / ❌  |
+|林富閎          |feature/member-d|在 header 加深色模式切換按鈕|https://github.com/Eric-wu0805/w5-collab-group10/pull/7#issue-4132138921| ✅ / ❌  |
+|張承新          |feature/member-b|新增清除對話按鈕與功能 |TBD| ✅ / ❌  |
 
 ---
 
@@ -232,9 +233,13 @@ blocking: 這個會影響其他功能，需要修一下才能 merge。
 
 > 每位組員各寫 2–3 句，說明這週對 PR / Code Review 的理解或感想
 
-**（組員姓名）：**
+**（吳宸宇）：**這次 W5 練習讓我實際走過了從切換分支 (Branch)、修改程式碼到發起 Pull Request 的完整 GitHub 協作流程。
 
-**（組員姓名）：**
+我為 Chatbot 重新設計了古典的歐式樣式，不僅讓畫面更有質感，也更熟悉了前端介面（HTML/CSS）的調整。
+
+透過這次體驗，我深刻體會到版本控制在團隊開發中的重要性，確保大家能安全且同時地進行專案開發。
+
+**（張承新）：**這次練習我負責實作「清除對話」功能。從建立分支到發 PR，讓我更熟悉 Git 的操作流程，也學會了如何撰寫清楚的 PR 描述與大家協作。
 
 **（組員姓名）：**
 
